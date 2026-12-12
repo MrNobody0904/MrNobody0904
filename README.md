@@ -1,190 +1,246 @@
-# Hey, I'm Pranav Raj 👋
-
-### Mathematics & Computing Student | Open-Source Contributor | Software Developer
+# Pranav Raj
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Exploring+Open+Source+%26+Software+Engineering;Building+Scalable+Applications;Contributing+to+Open-Source+Projects;Exploring+AI%2C+ML+%26+Data+Science;Mathematics+%2B+Technology+%2B+Innovation" alt="Typing SVG" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,50:172554,100:0369A1&text=PRANAV%20RAJ&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=Engineering%20Ideas%20Into%20Reality&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=MrNobody0904&label=Profile%20Views&color=0e75b6&style=flat" />
-  <img src="https://img.shields.io/github/followers/MrNobody0904?label=Followers&style=social" />
-</p>
-
----
-
-## 🚀 About Me
-
-I'm a B.Tech Mathematics & Computing student at **IIIT Bhagalpur**, interested in building software, exploring new technologies and contributing to open-source communities.
-
-* 🌍 Exploring the open-source ecosystem and collaborating with developer communities.
-* 💻 Building applications using JavaScript, React, Node.js, Python and C++.
-* 🤖 Exploring Artificial Intelligence, Machine Learning and Data Science.
-* 🧠 Practising Data Structures, Algorithms and Competitive Programming.
-* 📐 Interested in Mathematics, Optimization and their applications in Computing.
-* 🔧 Learning software architecture, backend engineering, APIs and distributed systems.
-
-**My philosophy:** Learn by building, improve by collaborating, and contribute by solving meaningful problems.
-
----
-
-## 🌍 Open Source & Community
-
-I believe open source is one of the best ways to learn software engineering, collaborate with developers worldwide and build technology that benefits everyone.
-
-* 🔍 Exploring open-source organizations and their codebases.
-* 🛠️ Interested in bug fixes, feature development, documentation and developer tooling.
-* 🤝 Learning collaborative development through Git, GitHub, issues and pull requests.
-* 🌱 Always looking to contribute to meaningful open-source projects.
-
-### 🏅 Contributor Recognition
+<h3 align="center">
+  Mathematics & Computing @ IIIT Bhagalpur
+</h3>
 
 <p align="center">
-  <a href="https://cloud.layer5.io/user/dcd8a70b-4c2f-4b3f-b231-0f1cee8f750d?tab=badges&badge=certified-meshery-contributor" alt="Certified Meshery Contributor">
-    <img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" />
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Open-Source+Contributor;Software+Developer;Competitive+Programmer;Exploring+AI%2FML+%26+Data+Science;Building+Systems%2C+Not+Just+Projects" alt="Typing animation" />
   </a>
-  <br />
-  <sup><a href="https://badges.layer5.io">Get your own badge</a></sup>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MrNobody0904">
+    <img src="https://komarev.com/ghpvc/?username=MrNobody0904&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" />
+  </a>
+  <a href="https://github.com/MrNobody0904?tab=followers">
+    <img src="https://img.shields.io/github/followers/MrNobody0904?style=flat-square&color=334155&label=FOLLOWERS" />
+  </a>
+  <a href="https://github.com/MrNobody0904?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-0F172A?style=flat-square&logo=github" />
+  </a>
 </p>
 
 ---
 
-## 🛠️ Technologies & Tools
+## `01` / About Me
 
-### Programming Languages
+I'm a Mathematics & Computing undergraduate at **IIIT Bhagalpur**, passionate about software engineering, open-source development, and the intersection of mathematics and technology.
+
+I enjoy understanding how systems work under the hood, building practical applications, and collaborating with developers to solve meaningful engineering problems.
+
+* Building web applications and backend systems.
+* Exploring open-source ecosystems and collaborative development.
+* Working with algorithms, data structures, and competitive programming.
+* Exploring Artificial Intelligence, Machine Learning, and Data Science.
+* Interested in mathematical optimization and computational problem-solving.
+* Learning about scalable architectures, APIs, and distributed systems.
+
+> I believe in learning by building, growing through collaboration, and contributing through code.
+
+---
+
+## `02` / Tech Stack
+
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,js" />
+  <img src="https://skillicons.dev/icons?i=cpp,c,python,java,javascript&theme=dark" />
 </p>
 
-### Frontend Development
+**Frontend Engineering**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,gsap" />
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,gsap&theme=dark" />
 </p>
 
-### Backend & Databases
+**Backend & Databases**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,mysql,mongodb,redis" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,flask,mysql,mongodb,redis&theme=dark" />
 </p>
 
-### AI / ML & Data Science
+**Data Science & Machine Learning**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=numpy,python&theme=dark" />
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-### Developer Tools & Platforms
+**Tools & Platforms**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,vercel" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman,vercel&theme=dark" />
 </p>
 
 ---
 
-## 💻 Selected Projects
+## `03` / Selected Projects
 
-### 1. [Cf_Analyst](https://github.com/MrNobody0904/Cf_analyst)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Competitive Programming Analytics Platform**
+### ⚡ Cf_Analyst
 
-A web application that analyzes Codeforces profiles and provides insights into competitive programming performance.
+**Competitive Programming Analytics**
 
-* 📊 Rating graphs and performance analytics.
-* 🧩 Problem-solving statistics and tag analysis.
-* 📈 Strengths, weaknesses and problem-solving trends.
-* 📄 PDF report generation.
+A Codeforces profile analytics platform that helps competitive programmers understand their performance.
 
-[Live Demo](https://cf-analystbeta.vercel.app/)
+* Rating and performance analytics.
+* Problem tag distribution.
+* Strength and weakness analysis.
+* Progress tracking and PDF reports.
 
-### 2. Adhyaay
+[Repository ↗](https://github.com/MrNobody0904/Cf_analyst)
 
-**Academic Resource & Student Collaboration Platform**
+[Live Application ↗](https://cf-analystbeta.vercel.app/)
 
-A centralized platform designed to improve academic resource accessibility for students at IIIT Bhagalpur.
+</td>
+<td width="50%" valign="top">
 
-* 📚 Notes and previous-year questions.
-* 🧠 PYQ intelligence.
-* 👨‍🏫 Mentorship resources.
-* 🎯 Student tools and academic dashboard.
+### 📚 Adhyaay
 
-### 3. BucksBin
+**Academic Resource Platform**
 
-**Digital Recycling & Reward Platform**
+A student-focused academic resource and collaboration platform for IIIT Bhagalpur.
 
-A sustainability-focused platform concept connecting recycling activities with digital incentives.
+* Notes and previous-year questions.
+* PYQ intelligence.
+* Mentorship resources.
+* Academic tools and dashboard.
 
-* ♻️ QR/barcode-based recycling.
-* 💰 Digital deposit and refund concept.
-* 📊 Recycling activity dashboard.
-* 🌍 Technology-driven sustainability.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### 4. RED-ZONE X
+### ♻️ BucksBin
 
-**AI + GIS Disaster Management System**
+**Digital Recycling & Rewards**
+
+A sustainability-focused platform concept exploring digital incentives for recycling.
+
+* QR/barcode-based identification.
+* Digital deposit and refund concept.
+* Recycling activity dashboard.
+* Reward-based engagement.
+
+</td>
+<td width="50%" valign="top">
+
+### 🗺️ RED-ZONE X
+
+**AI + GIS Disaster Management**
 
 A decision-support system concept for disaster risk assessment and emergency response.
 
-* 🗺️ GIS-based risk visualization.
-* 🤖 Machine learning-based risk assessment.
-* 🚨 Emergency route optimization.
-* 📡 Disaster response coordination.
+* GIS-based risk visualization.
+* Machine learning-based risk assessment.
+* Emergency route optimization.
+* Disaster response coordination.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧠 Competitive Programming
+## `04` / Open Source
+
+Open source is where engineering meets collaboration.
+
+I'm actively exploring open-source projects and strengthening my understanding of real-world software development.
+
+**Areas of contribution and interest**
+
+* Bug fixes and feature development.
+* Backend engineering and API development.
+* Documentation and developer tooling.
+* Understanding large codebases and software architecture.
+* Collaborative development through issues and pull requests.
+
+**Contributor Recognition**
+
+<p align="center">
+  <a href="https://cloud.layer5.io/user/dcd8a70b-4c2f-4b3f-b231-0f1cee8f750d?tab=badges&badge=certified-meshery-contributor">
+    <img width="175" src="https://badges.layer5.io/assets/badges/certified-meshery-contributor/certified-meshery-contributor.png" alt="Certified Meshery Contributor" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Certified Meshery Contributor · Layer5</sub>
+</p>
+
+---
+
+## `05` / Competitive Programming
 
 <p align="center">
   <a href="https://codeforces.com/profile/pranav_iiit">
-    <img src="https://img.shields.io/badge/Codeforces-Competitive%20Programming-blue?style=for-the-badge&logo=codeforces" />
+    <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
   <a href="https://www.codechef.com/users/mob_halo_93">
-    <img src="https://img.shields.io/badge/CodeChef-Problem%20Solving-brown?style=for-the-badge&logo=codechef" />
+    <img src="https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white" />
   </a>
 </p>
 
-* ⭐ CodeChef: 2-Star
-* 💻 Codeforces: Competitive Programmer
-* 🏅 Kshitij, IIT Kharagpur – Source Code CP Finalist (Top 5)
+* **CodeChef:** 2-Star
+* **Codeforces:** Competitive Programmer
+* **Achievement:** Top 5 Finalist – Source Code, Kshitij, IIT Kharagpur.
 
 ---
 
-## 📊 GitHub Statistics
+## `06` / GitHub Analytics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MrNobody0904&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrNobody0904&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=MrNobody0904&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrNobody0904&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
-## 🔥 Contribution Streak
+### Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MrNobody0904&theme=tokyonight&hide_border=true" />
-</p>
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrNobody0904&theme=tokyo-night&hide_border=true" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=MrNobody0904&theme=tokyonight&hide_border=true&background=0D1117" width="75%" />
 </p>
 
 ---
 
-## 🤝 Let's Connect & Collaborate
+## `07` / Contribution Journey
 
-I'm always interested in connecting with developers, exploring open-source projects and collaborating on interesting engineering problems.
+**February 2026 — Present**
+
+Every commit represents another step in the journey of learning, building, and contributing.
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MrNobody0904&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity%20%7C%20February%202026%20%E2%80%93%20Present&from=2026-02-01&to=2026-12-31" width="100%" />
+</p>
+
+### Watch the contributions grow
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MrNobody0904/MrNobody0904/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake" />
+</p>
+
+---
+
+## `08` / Let's Connect
+
+I'm always open to connecting with developers, contributing to interesting open-source projects, and collaborating on challenging engineering problems.
 
 <p align="center">
   <a href="https://github.com/MrNobody0904">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/pranav-raj-5a1080318/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://codeforces.com/profile/pranav_iiit">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
@@ -197,7 +253,11 @@ I'm always interested in connecting with developers, exploring open-source proje
 ---
 
 <p align="center">
-  <i>"Build. Contribute. Collaborate. Repeat."</i>
-  <br/><br/>
-  ⭐ From <a href="https://github.com/MrNobody0904">Pranav Raj</a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,50:172554,100:0F172A&height=110&section=footer" width="100%" />
+</p>
+
+<p align="center">
+  <b>BUILD · LEARN · CONTRIBUTE · REPEAT</b>
+  <br />
+  <sub>Designed with curiosity. Driven by engineering.</sub>
 </p>
